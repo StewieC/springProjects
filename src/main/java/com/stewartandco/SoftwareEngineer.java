@@ -1,9 +1,15 @@
 package com.stewartandco;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import org.hibernate.service.spi.InjectService;
+
 import java.util.Objects;
 
+@Entity
 public class SoftwareEngineer {
 
+    @Id
     private Integer id;
     private String name;
     private String techStack;
