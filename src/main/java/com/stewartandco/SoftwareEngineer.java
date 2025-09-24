@@ -1,20 +1,19 @@
 package com.stewartandco;
 
-import java.util.List;
 import java.util.Objects;
 
 public class SoftwareEngineer {
 
     private Integer id;
     private String name;
-    private List<String> techStack;
+    private String techStack;
 
     public SoftwareEngineer() {
     }
 
     public SoftwareEngineer(Integer id,
                             String name,
-                            List<String> techStack) {
+                            String techStack) {
         this.id = id;
         this.name = name;
         this.techStack = techStack;
@@ -40,7 +39,7 @@ public class SoftwareEngineer {
         return techStack;
     }
 
-    public void setTechStack(List<String> techStack) {
+    public void setTechStack(String techStack) {
         this.techStack = techStack;
     }
 
